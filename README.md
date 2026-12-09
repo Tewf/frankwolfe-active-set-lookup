@@ -5,17 +5,11 @@
 
 > [Lire en français](README.fr.md)
 
-Longer than the 80 lines this repository keeps its Markdown files under
-(`CONTRIBUTING.md` states the rule and its exceptions), because a
-stranger's entry point needs the answer, a usable code sample, and the
-reproduction commands together on one page, not spread across links
-before anything has been said.
-
 **The vertex the LMO just returned is not in the active set whenever
 `<g,v> < <g,s>`, where `s` is the active atom the step has already found
 best for the gradient `g`. That one comparison replaces `find_atom`'s
 linear scan at every call site in `FrankWolfe.jl`, at about 10 ns against
-the scan's 2,042 ns on Birkhoff n=60, with no index to build, insert into
+the scan's 2,071 ns on Birkhoff n=60, with no index to build, insert into
 or repair; a tie is settled by one comparison with `s`. On real runs it
 decided every call: 788 of 788 in blended pairwise conditional gradients,
 20,001 of 20,001 in pairwise Frank-Wolfe on Birkhoff n=60, where the

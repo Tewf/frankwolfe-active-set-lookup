@@ -5,17 +5,13 @@
 
 > [Read in English](README.md)
 
-Suit la structure de `README.md`, donc dépasse aussi les 80 lignes que ce
-dépôt impose à ses fichiers Markdown (`CONTRIBUTING.md`, en anglais,
-énonce la règle et ses exceptions), pour la même raison : la réponse, un
-exemple utilisable et les commandes de reproduction tiennent ensemble sur
-une seule page. En cas de doute, la version anglaise fait foi.
+En cas de doute, la version anglaise fait foi.
 
 **Le sommet que l'oracle linéaire (LMO) vient de renvoyer n'est pas dans
 l'ensemble actif dès que `<g,v> < <g,s>`, où `s` est l'atome actif que le
 pas a déjà trouvé meilleur pour le gradient `g`. Cette seule comparaison
 remplace le balayage linéaire de `find_atom` à chaque site d'appel de
-`FrankWolfe.jl`, en 10 ns environ contre 2 042 ns pour le balayage sur
+`FrankWolfe.jl`, en 10 ns environ contre 2 071 ns pour le balayage sur
 Birkhoff n=60, sans index à construire, à alimenter ni à réparer ; une
 égalité se règle par une comparaison avec `s`. Sur des exécutions réelles
 elle a tranché chaque appel : 788 sur 788 en gradient conditionnel par
